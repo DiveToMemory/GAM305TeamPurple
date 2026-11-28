@@ -151,10 +151,30 @@ Some assets were migrated from a prior project. The previous project was of a ve
 and nature so had several dependencies that made them difficult or impossible to adapt. While a few did adapt easily and nicely,
 some time was wasted on a one or two items I decided to ultimately scrap altogether,
 such as a physics-based pick up the player could carry and drop.
+
 ### How did the initial analysis of the game design document contribute to the decision to use these tools and techniques?
 
 (Zach)
 Our game design document had requirements for menus, a HUD, interactables, etc. that just
 made CommonUI seem like a no-brainer to me. The plugin made it (somewhat) easy to set up
 a modular widget structure.
+
+
+---Module Five Project Log - Team Reflection---
+
+
+### What parts of the plan did the team perceive to go well in relation to the last stage evaluation?
+
+### What parts of the plan did the team perceive to go wrong in relation to the last stage evaluation?
+
+### How were the previous evaluations integrated into this latest stage?
+
+### What would you do differently to improve the collaboration or development process?
+
+(Andrew)
+One thing we could improve on is the designation of tasks in our task list. Either at the beginning of the week or the end of the previous week, we could establish a list of features or tasks that need doing, and team members can sign their name to take ownership of tasks. So far, we have been updating it as we work on things, but it would help to have a visible list of everything that needs to get done for the given week in advance to ensure nothing falls through the cracks.
+
+### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
+
+### Identify the completed stage of development of the intended Beta and address the project schedule to meet Final Release development deadline.
 
