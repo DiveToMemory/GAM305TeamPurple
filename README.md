@@ -194,5 +194,10 @@ our differences in schedules makes something like this difficult to set on a giv
 
 ### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
 
+(Ryan)
+So far, as far as techniques and tools go, there hasn't been anything that wasn't helpful other than the lack of organization.
+
 ### Identify the completed stage of development of the intended Beta and address the project schedule to meet Final Release development deadline.
 
+(Ryan)
+For the completed Beta build, we ensured that the inventory system is up and running as well, including a proper death mechanic. To meet the final release, we will need to spend time laying out the playing field with workable relics, creating/importing assets, and developing the final boss. 
