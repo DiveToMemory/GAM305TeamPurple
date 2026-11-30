@@ -110,6 +110,9 @@ events and functions were firing. Examples from the UI/UX side:
   Now each instance of each trigger (tripwire or camera) is tied to a specific targeted instance
   of the movable walls and do not interfere with each other.
 
+(Ryan)
+After creating the health system, I've been notified that the sentries Andrew had imported from his previous project were not successfully dealing damage to the player character. Being familiar with the setup I've placed, I took a look at the blueprint for the sentries' projectile myself. The logic was going in the right direction, and it took me a fair minute to figure out why it wasn't responding to the health blueprint properly. It turns out, an empty variable was created using a similar naming scheme as the blueprint and was calling to it, which explains why nothing was happening. The fix was fairly straightforward once I'd managed to crack the code, and I simply adjusted it to properly call out to the health blueprint instead of the variable. 
+
 ### In terms of the QA and testing process, what would you do differently?
 
 (Zach)
@@ -128,9 +131,13 @@ difficult to do since our schedules are entirely different across the team.
   handling.
 - **GitHub:** My first experience with a team project using github and it's fantastic.
   Easy to access and update the project for us all using git.
-  (Andrew)
+
+(Andrew)
 - **Discord** Discord has facilitated quick and easy communication for when merge requests have been made
   or for general progress updates between team members.
+
+(Ryan)
+- **Tasklist:** Creating a task list through a seperate, viewable Google Doc was very handy when laying out current tasks for team members to achieve throughout the week. 
 
 ### Were there any tools or techniques that were not helpful, and why?
 
@@ -138,15 +145,54 @@ difficult to do since our schedules are entirely different across the team.
 CommonUI added setup overhead (viewport client, input data, stacks)
 and caused some early bugs that I had to deal with because I hadn't decided to use
 the plugin from the start, so merging/switching over took a bit of tinkering.
+
 (Andrew)
 Some assets were migrated from a prior project. The previous project was of a very different design
 and nature so had several dependencies that made them difficult or impossible to adapt. While a few did adapt easily and nicely,
 some time was wasted on a one or two items I decided to ultimately scrap altogether,
 such as a physics-based pick up the player could carry and drop.
+
 ### How did the initial analysis of the game design document contribute to the decision to use these tools and techniques?
 
 (Zach)
 Our game design document had requirements for menus, a HUD, interactables, etc. that just
 made CommonUI seem like a no-brainer to me. The plugin made it (somewhat) easy to set up
 a modular widget structure.
+
+
+---Module Five Project Log - Team Reflection---
+
+
+### What parts of the plan did the team perceive to go well in relation to the last stage evaluation?
+
+(Zach)
+Implementing the inventory UI was relatively straightforward this week and I didn't run into the same problem from last week where adding my blueprints/widgets affected what 
+had already been established. It's definitely easier in this week because we are building off of what we've already set as the foundation, rather than starting from scratch.
+
+### What parts of the plan did the team perceive to go wrong in relation to the last stage evaluation?
+
+(Zach)
+One thing that I would say went "wrong" would be in relation to what Andrew mentioned below. Since our availability is all out of sync, it's difficult to collectively set our
+objective for the end of the week while also following up with progress. Everyone is available to work on our project at different times, and not everyone is able to 
+consistently check in on the team.
+
+### How were the previous evaluations integrated into this latest stage?
+
+(Zach)
+I stayed mindful of the bugs that I had encountered in the previous week and was constantly testing any new features/tweaks that I made to ensure that they were working as intended
+and didn't break any game logic that we currently had in place.
+
+### What would you do differently to improve the collaboration or development process?
+
+(Andrew)
+One thing we could improve on is the designation of tasks in our task list. Either at the beginning of the week or the end of the previous week, we could establish a list of features or tasks that need doing, and team members can sign their name to take ownership of tasks. So far, we have been updating it as we work on things, but it would help to have a visible list of everything that needs to get done for the given week in advance to ensure nothing falls through the cracks.
+
+(Zach)
+I completely agree with what Andrew mentioned in that it would be more organized and easier for the group to follow along if we established a baseline for what needed to be covered
+in a given week. That would make it significantly easier to know what needs to get done and when and having that visible list would indeed be helpful. Though, as we've mentioned before,
+our differences in schedules makes something like this difficult to set on a given time/day.
+
+### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
+
+### Identify the completed stage of development of the intended Beta and address the project schedule to meet Final Release development deadline.
 
