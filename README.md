@@ -200,4 +200,4 @@ So far, as far as techniques and tools go, there hasn't been anything that wasn'
 ### Identify the completed stage of development of the intended Beta and address the project schedule to meet Final Release development deadline.
 
 (Ryan)
-For the completed Beta build, we ensured that the inventory system is up and running as well, including a proper death mechanic. To meet the final release, we will need to spend time laying out the playing field with workable relics, creating/importing assets, and developing the final boss. 
+For the completed Beta build, we ensured that the inventory system is up and running as well, including a proper death mechanic. To meet the final release, we will need to spend time laying out the playing field with workable relics, creating/importing assets, and developing the final boss throughout the coming week. 
