@@ -195,7 +195,7 @@ our differences in schedules makes something like this difficult to set on a giv
 ### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
 
 (Ryan)
-So far, as far as techniques and tools go, there hasn't been anything that wasn't helpful other than the lack of organization.
+So far, as far as techniques and tools go, there hasn't been anything that wasn't helpful other than the lack of organization on my part as project lead.
 
 ### Identify the completed stage of development of the intended Beta and address the project schedule to meet Final Release development deadline.
 
