@@ -151,6 +151,7 @@ Some assets were migrated from a prior project. The previous project was of a ve
 and nature so had several dependencies that made them difficult or impossible to adapt. While a few did adapt easily and nicely,
 some time was wasted on a one or two items I decided to ultimately scrap altogether,
 such as a physics-based pick up the player could carry and drop.
+
 ### How did the initial analysis of the game design document contribute to the decision to use these tools and techniques?
 
 (Zach)
@@ -158,3 +159,57 @@ Our game design document had requirements for menus, a HUD, interactables, etc. 
 made CommonUI seem like a no-brainer to me. The plugin made it (somewhat) easy to set up
 a modular widget structure.
 
+
+---Module Five Project Log - Team Reflection---
+
+
+### What parts of the plan did the team perceive to go well in relation to the last stage evaluation?
+
+(Zach)
+Implementing the inventory UI was relatively straightforward this week and I didn't run into the same problem from last week where adding my blueprints/widgets affected what 
+had already been established. It's definitely easier in this week because we are building off of what we've already set as the foundation, rather than starting from scratch.
+
+### What parts of the plan did the team perceive to go wrong in relation to the last stage evaluation?
+
+(Zach)
+One thing that I would say went "wrong" would be in relation to what Andrew mentioned below. Since our availability is all out of sync, it's difficult to collectively set our
+objective for the end of the week while also following up with progress. Everyone is available to work on our project at different times, and not everyone is able to 
+consistently check in on the team.
+
+### How were the previous evaluations integrated into this latest stage?
+
+(Zach)
+I stayed mindful of the bugs that I had encountered in the previous week and was constantly testing any new features/tweaks that I made to ensure that they were working as intended
+and didn't break any game logic that we currently had in place.
+
+### What would you do differently to improve the collaboration or development process?
+
+(Andrew)
+One thing we could improve on is the designation of tasks in our task list. Either at the beginning of the week or the end of the previous week, we could establish a list of features or tasks that need doing, and team members can sign their name to take ownership of tasks. So far, we have been updating it as we work on things, but it would help to have a visible list of everything that needs to get done for the given week in advance to ensure nothing falls through the cracks.
+
+(Zach)
+I completely agree with what Andrew mentioned in that it would be more organized and easier for the group to follow along if we established a baseline for what needed to be covered
+in a given week. That would make it significantly easier to know what needs to get done and when and having that visible list would indeed be helpful. Though, as we've mentioned before,
+our differences in schedules makes something like this difficult to set on a given time/day.
+
+### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
+
+(Ryan)
+So far, as far as techniques and tools go, there hasn't been anything that wasn't helpful other than the lack of organization on my part as project lead.
+
+### Identify the completed stage of development of the intended Beta and address the project schedule to meet Final Release development deadline.
+
+(Ryan)
+For the completed Beta build, we ensured that the inventory system is up and running as well, including a proper death mechanic. To meet the final release, we will need to spend time laying out the playing field with workable relics, creating/importing assets, and developing the final boss throughout the coming week. 
+
+---Module Six Project Log - Team Reflection---
+
+### What parts of the plan did the team perceive to go well in relation to the last stage of evaluation?
+
+### What parts of the plan did the team perceive to go wrong in relation to the last stage of evaluation?
+
+### How were the previous evaluations integrated into this latest stage? 
+
+### What would you do differently to improve the collaboration or development process?
+
+### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
