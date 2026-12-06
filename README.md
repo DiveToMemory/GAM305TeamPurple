@@ -205,8 +205,12 @@ For the completed Beta build, we ensured that the inventory system is up and run
 ---Module Six Project Log - Team Reflection---
 
 ### What parts of the plan did the team perceive to go well in relation to the last stage of evaluation?
+(Andrew)
+Testing has been going well with team members pitching in and testing each other's additions. Zach and Cody have collaborated to resolve some issues with inventory and pickups, and Ryan has done a great job filling in the gaps with whatever is needed.
 
 ### What parts of the plan did the team perceive to go wrong in relation to the last stage of evaluation?
+(Andrew)
+One thing that did go wrong was that I had forgotten to switch branches at one point during my workflow, which resulted in several conflicts. Ryan was able to resolve these, but it did result in a bit more work for him, and I had to delete and re-clone the project on my machine due to some issues with my local files.
 
 ### How were the previous evaluations integrated into this latest stage? 
 
