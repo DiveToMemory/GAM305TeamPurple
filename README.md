@@ -204,12 +204,42 @@ For the completed Beta build, we ensured that the inventory system is up and run
 
 ---Module Six Project Log - Team Reflection---
 
+---Module Six Project Log - Team Reflection---
+
 ### What parts of the plan did the team perceive to go well in relation to the last stage of evaluation?
+(Andrew)
+Testing has been going well with team members pitching in and testing each other's additions. Zach and Cody have collaborated to resolve some issues with inventory and pickups, and Ryan has done a great job filling in the gaps with whatever is needed.
+
+(Zach)
+On the UI/UX side, building systems as reusable pieces paid off. The inventory is a component backed by a data table, so adding a new item is a quick data change instead of a whole
+new blueprint. As Andrew mentioned, it made it relatively easy to fix some issues/link together the system with Cody's relic items with just an item ID. The death screen is also the
+same idea, a call from the controller so the death event can be called without having to know about the widgets. Ryan has indeed done an excellent job in hopping in to help wherever
+he sees fit.
 
 ### What parts of the plan did the team perceive to go wrong in relation to the last stage of evaluation?
+(Andrew)
+One thing that did go wrong was that I had forgotten to switch branches at one point during my workflow, which resulted in several conflicts. Ryan was able to resolve these, but it did result in a bit more work for him, and I had to delete and re-clone the project on my machine due to some issues with my local files.
+
+(Zach)
+One thing that went wrong was I had linked the pause menu's Resume button to a level reload because I had the wrong node wired in. Cody's relic pickups also weren't being properly
+added to the inventory, but as we mentioned, that was a relatively straightforward fix.
 
 ### How were the previous evaluations integrated into this latest stage? 
 
+(Zach)
+Our Module Four reflections said that we should test earlier and recheck existing systems after adding new ones. I followed that and built each piece of the UI and tested it on
+its own before connecting it to anything. When something broke, I compared it against a working piece, for example a plain button versus our custom menu button. I also replayed the full
+loop after changes since pause had a bit of a problem before. 
+
 ### What would you do differently to improve the collaboration or development process?
 
+(Zach)
+I think that I'd follow up more on the shared bug list. Andrew's example of a branch mix-up shows how a small slip can start to snowball. Something like a pre-work checklist would
+also be nice to make sure we're on track before diving into a session.
+
 ### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
+
+(Zach)
+Having the pause menu inherit from the main menu backfired because the inherited buttons were hard to find/edit and made our Resume bug harder to narrow down. Blueprints also merge poorly
+in source control, which fits the conflicts Andrew ran into. Next time I think that I'd decide early on whether the project uses CommonUI everywhere or nowhere and I'd give each screen
+it's own widget instead of using inheritance.
