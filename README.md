@@ -222,6 +222,9 @@ One thing that did go wrong was that I had forgotten to switch branches at one p
 One thing that went wrong was I had linked the pause menu's Resume button to a level reload because I had the wrong node wired in. Cody's relic pickups also weren't being properly
 added to the inventory, but as we mentioned, that was a relatively straightforward fix.
 
+(Ryan)
+As Andrew is pointing out, he had forgotten to switch branches before pushing his updates. A similar event occurred with Cody's branch as well. I was able to take up the mantle and import these changes onto the main branch as accurately as possible, and although it did take a lot of time and work, I was able to get most of it intact with one glaring issue I wasn't able to resolve in time of release.
+
 ### How were the previous evaluations integrated into this latest stage? 
 
 (Zach)
@@ -235,7 +238,13 @@ loop after changes since pause had a bit of a problem before.
 I think that I'd follow up more on the shared bug list. Andrew's example of a branch mix-up shows how a small slip can start to snowball. Something like a pre-work checklist would
 also be nice to make sure we're on track before diving into a session.
 
+(Ryan)
+In addition to a track list, I probably should've given a heads-up on any new additions I was working on. While I did mention I'd be getting some assets from Fab, I didn't mention anything prior about incorporating a healing potion item, and I'd imagine that likely caused some hiccups as well as potential conflicts. 
+
 ### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
+
+(Ryan)
+Unfortunately, the porting-over process is not as simple a task as one might think. While some things were easily able to be copied and pasted from one project to another, having to understand how certain systems work, like security cameras, is another. For smaller-scale systems, this was no issue as I was able to understand the code to get systems working properly again for the most part, but bigger systems, such as collecting all 6 relics to open the final door, were a bigger issue that I was not able to resolve so easily since there was more than one system in place for it. 
 
 (Zach)
 Having the pause menu inherit from the main menu backfired because the inherited buttons were hard to find/edit and made our Resume bug harder to narrow down. Blueprints also merge poorly
