@@ -244,7 +244,7 @@ In addition to a track list, I probably should've given a heads-up on any new ad
 ### Were there any tools or techniques that you did not find helpful in the success of your project development? Why?
 
 (Ryan)
-Unfortunately, the porting-over process is not as simple a task as one might think. While some things were easily able to be copied and pasted from one project to another, having to understand how certain systems work, like security cameras, is another. For smaller-scale systems, this was no issue as I was able to understand the code to get systems working properly again for the most part, but bigger systems, such as collecting all 6 relics to open the final door, were a bigger issue that I was not able to resolve so easily since there was more than one system in place for it. 
+Unfortunately, the porting-over process is not as simple of a task as one might think. While some things were easily able to be copied and pasted from one project to another, having to understand how certain systems work, like security cameras, is another. For smaller-scale systems, this was no issue as I was able to understand the code to get systems working properly again for the most part, but bigger systems, such as collecting all 6 relics to open the final door, were a bigger issue that I was not able to resolve so easily since there was more than one system in place for it. 
 
 (Zach)
 Having the pause menu inherit from the main menu backfired because the inherited buttons were hard to find/edit and made our Resume bug harder to narrow down. Blueprints also merge poorly
